@@ -61,3 +61,4 @@ pids
 
 # Optional: Keep the lock file in git (uncomment if you want to keep it)
 # package-lock.json is kept in git for consistent installs
+.vercel
